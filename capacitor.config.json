@@ -1,0 +1,6 @@
+{
+  "appId": "com.headbop.studio",
+  "appName": "Headbop Studio",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
